@@ -6,13 +6,13 @@ static const unsigned int snap      = 32;       /* snap pixel */
 static const int showbar            = 1;        /* 0 means no bar */
 static const int topbar             = 1;        /* 0 means bottom bar */
 static const int focusonwheel = 0;
-static const char *fonts[]          = { "TerminessNerdFontPropo:size=12" };
+static const char *fonts[]          = { "IosevkaNerdFont:size=12" };
 static const char dmenufont[]       = "TerminessNerdFont:size=12";
 static const char col_gray1[]       = "#11111b";
 static const char col_gray2[]       = "#1e1e2e";
 static const char col_gray3[]       = "#ffffff";
 static const char col_gray4[]       = "#ffffff";
-static const char col_cyan[]        = "#89b4fa";
+static const char col_cyan[]        = "#f38ba8";
 static const char *colors[][3]      = {
 	/*               fg         bg         border   */
 	[SchemeNorm] = { col_gray3, col_gray1, col_gray2 },
@@ -52,7 +52,7 @@ static const int systraypinningfailfirst       = 1;
 
 static const Layout layouts[] = {
 	/* symbol     arrange function */
-	{ "[float]",      NULL },    /* first entry is default */
+	{ "[roses]",      NULL },    /* first entry is default */
 	{ "[tile]",      tile },    /* no layout function means floating behavior */
 	{ "[monocle]",      monocle },
 };
